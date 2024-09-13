@@ -1,1 +1,0 @@
-This project aims to develop a Large Language Model (LLM) powered online teaching assistant for the Requirements Engineering (RE) course. Leveraging LLMs, this web application will provide students with dynamic, context-sensitive support throughout the course, including real-life examples, explanations, quizzes, and additional learning resources.

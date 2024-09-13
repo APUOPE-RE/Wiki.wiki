@@ -50,7 +50,7 @@ If we receive information on similar projects from this course
 ### 3.2.3 Privacy and Security
 - Ensure the security of student data and conversation history.
 
-## 2.3 System Requirements
+## 3.3 System Requirements
 - **Software Requirements**: The application should be developed using technologies familiar to the team to minimize risks and reduce learning curves.
 - **Hardware Requirements**: The system should be deployable on standard cloud infrastructure.
 - **Performance Requirements**: To be determined (Maybe need to know the expected number of students)

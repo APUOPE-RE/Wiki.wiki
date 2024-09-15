@@ -32,11 +32,9 @@ If we receive information on similar projects from this course
 **Priorities**: 1 = Most important, 2 = Important, 3 = Least important
 **Types**: F = Functional, NF = Non-functional, R = Restriction, CP = Content production, CC = Content consuming, M = Maintaining, O = Other
 
-***
-
 1. Teachers can update the course information and materials
-Priorities: 1
-Types: F
+- Priorities: 1
+* Types: F
 
 
 ### 2.3.1 Responsible teacher

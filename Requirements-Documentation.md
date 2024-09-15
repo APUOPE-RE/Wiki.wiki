@@ -24,6 +24,7 @@ The success of the project will be based on the feasibility of the functional im
 - **Participation**: User Testing
 
 ### 2.1.3 University IT support?
+- To be determined (if needed)
 
 ## 2.2 Existing System Analysis
 If we receive information on similar projects from this course

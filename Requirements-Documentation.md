@@ -14,23 +14,28 @@ The success of the project will be based on the feasibility of the functional im
 
 
 # 2. Requirements Gathering
-## 2.1 Stakeholders Analysis
-- Responsible teacher
-- Students
-- University IT support?
+## 2.1 Stakeholders
+### 2.1.1 Responsible teacher
+- **Role**: Decision-maker, User
+- **Required Participation *: Requirement interview, Sprint meeting, User Testing
+
+### 2.1.2 Students
+- **Role**: User
+- **Role**: User Testing
+
+### 2.1.3 University IT support?
 
 ## 2.2 Existing System Analysis
 If we receive information on similar projects from this course
 
-## 2.3 Requirements Gathering Plan
+## 2.3 Preliminary requirements
+**ID 01**: Teachers can add update the course information and materials
+
+
+
 ### 2.3.1 Responsible teacher
-- Sprint meeting every two weeks
 
-### 2.3.2 Students
-- To be determined
 
-### 2.3.3 University IT support
-- To be determined (if needed)
 
 # 3. Preliminary Requirements
 ## 3.1 Functional Requirements

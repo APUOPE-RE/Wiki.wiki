@@ -1,25 +1,36 @@
 # 1. Introduction
 This project aims to develop a Large Language Model (LLM) powered online teaching assistant for the Requirements Engineering (RE) course. Leveraging LLMs, this web application will provide students with dynamic, context-sensitive support throughout the course, including real-life examples, explanations, quizzes, and additional learning resources.
 
-## 1.1 Project Objectives
+## 1.1 Background
+The responsible teacher for the RE course at Tampere University wanted to implement a system that utilized LLM as a teaching assistant. 
+This project will be developed by Group 4 of the Systems Engineering Project course. The main objective of this project is to develop a system that will help students understand the RE concepts and reduce the workload of the responsible teacher.
+In this system, students can get explanations of course content, take quizzes, and get answers to their questions. Tests and questions should be personalized as history is accumulated.
+The success of the project will be based on the feasibility of the functional implementation, ease of use, and accuracy of information in the content provided. This application is planned for future implementation in actual requirements engineering courses.
+
+## 1.2 Main Objectives
 - **Provide Contextual Support**: Analyze lecture and textbook content to generate tailored examples and explanations, relating theoretical concepts to practical applications.
 - **Create Quizzes**: Generate quizzes that assess students' understanding of key concepts, with adaptive difficulty based on previous quiz performance.
 - **Offer Additional Learning Support**: Provide other forms of assistance, such as answering questions related to course content and offering supplementary materials.
 
 
 # 2. Requirements Gathering
-## 2.1 Project Background
-
-## 2.2 Stakeholders Analysis
+## 2.1 Stakeholders Analysis
+- Responsible teacher
 - Students
-- Responsible teachers/ lecturers
 - University IT support?
 
-## 2.3 Existing System Analysis
+## 2.2 Existing System Analysis
 If we receive information on similar projects from this course
 
-## 2.4 Requirements Gathering Plan
+## 2.3 Requirements Gathering Plan
+### 2.3.1 Responsible teacher
+- Sprint meeting every two weeks
 
+### 2.3.2 Students
+- To be determined
+
+### 2.3.3 University IT support
+- To be determined (if needed)
 
 # 3. Preliminary Requirements
 ## 3.1 Functional Requirements
@@ -43,7 +54,7 @@ If we receive information on similar projects from this course
 ### 3.2.2 Technology Stack
 - **Web Application**: The assistant will be a web-based application, allowing easy access and integration with the university’s infrastructure.
 - **Frontend**: Next.js
-- **Backend**: Java**
+- **Backend**: Java
 - **LLM**: LLaMA
 - **Database** : To be ditermined
 

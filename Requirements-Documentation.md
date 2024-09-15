@@ -28,21 +28,6 @@ The success of the project will be based on the feasibility of the functional im
 ## 2.2 Existing System Analysis
 If we receive information on similar projects from this course
 
-## 2.3 Preliminary requirements
-**Priorities**: 1 = Most important, 2 = Important, 3 = Least important  
-**Types**: F = Functional, NF = Non-functional, R = Restriction, CP = Content production, CC = Content consuming, M = Maintaining, O = Other
-
-**ID 1. Teachers can update the course information and materials**  
-Priorities: 1  /  Types: F
-
-**ID 2.**  
-Priorities: 1  /  Types: F
-
-**ID 3.**  
-Priorities: 1  /  Types: F
-
-
-
 # 3. Preliminary Requirements
 ## 3.1 Functional Requirements
 ### 3.1.1 Interactive Assistance
@@ -79,3 +64,15 @@ Priorities: 1  /  Types: F
 - **Security Requirements**: Ensure the security of student data and conversation history.
 - **Scalability Requirements**: The system should be scalable to accommodate future growth in user numbers or additional features.
 
+# 4. Requirements Categorization
+**Priorities**: 1 = Most important, 2 = Important, 3 = Least important  
+**Types**: F = Functional, NF = Non-functional, R = Restriction, CP = Content production, CC = Content consuming, M = Maintaining, O = Other
+
+**ID 1. Teachers can update the course information and materials**  
+Priorities: 1  /  Types: F
+
+**ID 2.**  
+Priorities: 1  /  Types: F
+
+**ID 3.**  
+Priorities: 1  /  Types: F

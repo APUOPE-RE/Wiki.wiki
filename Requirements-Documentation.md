@@ -17,11 +17,11 @@ The success of the project will be based on the feasibility of the functional im
 ## 2.1 Stakeholders
 ### 2.1.1 Responsible teacher
 - **Role**: Decision-maker, User
-- **Required Participation *: Requirement interview, Sprint meeting, User Testing
+- **Participation**: Requirement interview, Sprint meeting, User Testing
 
 ### 2.1.2 Students
 - **Role**: User
-- **Role**: User Testing
+- **Participation**: User Testing
 
 ### 2.1.3 University IT support?
 

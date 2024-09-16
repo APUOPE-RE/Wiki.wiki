@@ -1,1 +1,0 @@
-*** in here will be requirements of how implemented tool will handle course material ***

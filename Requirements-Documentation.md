@@ -3,9 +3,9 @@ This project aims to develop a Large Language Model (LLM) powered online teachin
 
 ## 1.1 Background
 The responsible teacher for the RE course at Tampere University wanted to implement a system that utilized LLM as a teaching assistant. 
-This project will be developed by Group 4 of the Systems Engineering Project course. The main objective of this project is to develop a system that will help students understand the RE concepts and reduce the workload of the responsible teacher.
+This project will be developed by Group 5 of the Systems Engineering Project course. The main objective of this project is to develop a system that will help students understand the RE concepts and reduce the workload of the responsible teacher.
 In this system, students can get explanations of course content, take quizzes, and get answers to their questions. Tests and questions should be personalized as history is accumulated.
-The success of the project will be based on the feasibility of the functional implementation, ease of use, and accuracy of information in the content provided. This application is planned for future implementation in actual requirements engineering courses.
+The project's success will be based on the feasibility of the functional implementation, ease of use, and accuracy of information in the content provided. This application is planned for future implementation in actual requirements engineering courses.
 
 ## 1.2 Main Objectives
 - **Provide Contextual Support**: Analyze lecture and textbook content to generate tailored examples and explanations, relating theoretical concepts to practical applications.

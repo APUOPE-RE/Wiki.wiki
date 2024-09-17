@@ -27,7 +27,13 @@ The project's success will be based on the feasibility of the functional impleme
 - To be determined (if needed)
 
 ## 2.2 Existing System Analysis
-If we receive information on similar projects from this course
+### Pg4n: A similar project from a past course ### 
+- **Cloud service**: Amazon Web Service (AWS)
+- **LLM**: Llama 2 70B by Meta
+- **Programming language**: Python (can't remember libraries)
+- **Editor**: VSCode (except the lambda-function in AWS)
+- **Others**: Docker (to simulate Linux-environment), Poetry, Github
+
 
 # 3. Preliminary Requirements
 ## 3.1 Functional Requirements

@@ -59,6 +59,7 @@ The project's success will be based on the feasibility of the functional impleme
 - **Web Application**: The assistant will be a web-based application, allowing easy access and integration with the university’s infrastructure.
 - **Frontend**: Next.js
 - **Backend**: Java
+- **Interfaces**: REST
 - **LLM**: LLaMA
 - **Database** : To be ditermined
 

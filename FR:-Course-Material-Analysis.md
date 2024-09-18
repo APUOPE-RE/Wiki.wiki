@@ -1,9 +1,9 @@
 On this page there is described, how the implemented tool will use course and text book material. 
 
-# Description
+# 1. Description
 The implemented tool should analyze the content of each lecture and the corresponding textbook chapters. With the created analysis, tool can make different, tailored examples and detailed explanations for user to teach more about the handled subject. Examples should include theoretical knowledge with practical applications. Tool must be able to clarify the already given example or make a new one for the student, if asked. By making the possibility to clarify the already given example or creating a new one will give tailored user experience for the student to understand the discussed matter better. By giving theoretical knowledge together with practical applications 
 
-# Functionalities
+# 2. Functionalities
 Tool should be able to create:
 - Answers based on course material
 - Real life examples

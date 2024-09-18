@@ -38,7 +38,7 @@ The project's success will be based on the feasibility of the functional impleme
 # 3. Preliminary Requirements
 ## 3.1 Functional Requirements
 ### 3.1.1 Interactive Assistance
-- **Example Generation**: APUOPE-RE should generate real-world examples relevant to course material based on lecture notes and textbooks.
+- **Example Generation**: APUOPE-RE should generate real-world and tailored examples relevant to course material based on lecture notes and textbooks.
 - **Explanation of Concepts**: Provide detailed explanations of complex concepts to improve student comprehension.
 
 ### 3.1.2 Quizzing System
@@ -49,6 +49,7 @@ The project's success will be based on the feasibility of the functional impleme
 - **Question Answering**: The assistant should answer student questions related to course content.
 - **Conversation Memory**: The assistant should track and remember previous conversations to provide context-sensitive answers, ensuring better interaction continuity and relevance.
 - **Additional Resources**: Provide supplementary resources or guidance for further study if required.
+- **Summary Generation**: The assistant should provide summaries or key points of lessons, text book chapters and materials.
 
 ## 3.2 Non-functional Requirements
 ### 3.2.1 Accuracy and Bias Mitigation
@@ -62,11 +63,11 @@ The project's success will be based on the feasibility of the functional impleme
 - **Database** : To be ditermined
 
 ### 3.2.3 Privacy and Security
-- Ensure the security of student data and conversation history.
+- **Conversation history**: Ensure the security of each student's personal conversations with the assistant.
+- **GDPR**: The system must comply with the regulations of the GDPR law when processing personal data.
 
 ## 3.3 System Requirements
 - **Software Requirements**: The application should be developed using technologies familiar to the team to minimize risks and reduce learning curves.
 - **Hardware Requirements**: The system should be deployable on standard cloud infrastructure.
 - **Performance Requirements**: To be determined (Maybe need to know the expected number of students)
-- **Security Requirements**: Ensure the security of student data and conversation history.
 - **Scalability Requirements**: The system should be scalable to accommodate future growth in user numbers or additional features.

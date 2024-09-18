@@ -71,3 +71,5 @@ The project's success will be based on the feasibility of the functional impleme
 - **Hardware Requirements**: The system should be deployable on standard cloud infrastructure.
 - **Performance Requirements**: To be determined (Maybe need to know the expected number of students)
 - **Scalability Requirements**: The system should be scalable to accommodate future growth in user numbers or additional features.
+- **Conversation history**: Ensure the security of each student's personal conversations with the assistant.
+- **GDPR**: The system must comply with the regulations of the GDPR law when processing personal data.

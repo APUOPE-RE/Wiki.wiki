@@ -33,8 +33,8 @@ TBD
 # 4. Database
 
 User's credentials are stored in database table **Account**
-| Column | Type |
-| ------------- | ------------- |
-| id | INT |
-| username | VARCHAR(50)  |
-| password  | VARCHAR(50)  |
+| Column | Type | NULLABLE |
+| ------------- | ------------- | ------------- |
+| id | INT PRIMARY KEY| FALSE |
+| username | VARCHAR(50)  | FALSE |
+| password  | VARCHAR(50)  | FALSE |

@@ -45,4 +45,4 @@ When user logs in to the application, each session's log in and log out timestam
 | id | INT | PRIMARY KEY | FALSE |
 | account_id | INT | FOREIGN KEY Account(id) | FALSE |
 | log_in  | TIMESTAMP | - | FALSE |
-| log_out  | TIMESTAMP | - | FALSE |
+| log_out  | TIMESTAMP | - | TRUE |

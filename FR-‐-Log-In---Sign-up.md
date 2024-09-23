@@ -29,3 +29,12 @@ The UI of sign up page is defined below:
 # 3. Return password
 ## Description
 TBD
+
+# 4. Database
+
+User's credentials are stored in database table **Account**
+| Column | Type |
+| ------------- | ------------- |
+| id | INT |
+| username | VARCHAR(50)  |
+| password  | VARCHAR(50)  |

@@ -31,10 +31,18 @@ The UI of sign up page is defined below:
 TBD
 
 # 4. Database
-
 User's credentials are stored in database table **Account**
-| Column | Type | NULLABLE |
-| ------------- | ------------- | ------------- |
-| id | INT PRIMARY KEY| FALSE |
-| username | VARCHAR(50)  | FALSE |
-| password  | VARCHAR(50)  | FALSE |
+| Column | Type | Key | Nullable |
+| ------------- | ------------- | ------------- | ------------- |
+| id | INT |  PRIMARY KEY | FALSE |
+| username | VARCHAR(50) | - | FALSE |
+| password  | VARCHAR(50) | - | FALSE |
+
+# 5. Session
+When user logs in to the application, each session's log in and log out timestamps are stored in database table **Session**
+| Column | Type | Key | Nullable |
+| ------------- | ------------- | ------------- | ------------- |
+| id | INT | PRIMARY KEY | FALSE |
+| account_id | INT | FOREIGN KEY Account(id) | FALSE |
+| log_in  | TIMESTAMP | - | FALSE |
+| log_out  | TIMESTAMP | - | FALSE |

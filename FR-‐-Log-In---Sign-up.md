@@ -2,7 +2,7 @@ Via log in and sign up page student can start using the teaching assistant. In t
 
 # 1. Log in
 ## Description
-To use the application, user must first log in to the application. To log in, user must give *username* and *password* in the log in page. Username and password are defined by user, when one has signed up to the application. More about Sign in -page here (link here). If user has forgotten one's password, user can click "Forgot password" to return it. More about returning password here (link here).
+To use the application, user must first log in to the application. To log in, user must give **username** and **password** in the log in page. Username and password are defined by user, when one has signed up to the application. More about Sign in -page here (link here). If user has forgotten one's password, user can click "Forgot password" to return it. More about returning password here (link here).
 
 ## UI
 The UI of log in page is defined below:

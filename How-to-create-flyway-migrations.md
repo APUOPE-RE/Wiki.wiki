@@ -2,6 +2,8 @@
 Flyway is a database migration tool that automates the process of version-controlling schema changes. It enables developers to apply and track incremental changes to the database
 
 ## How to make changes to the database
+Once a migration script is applied and merged, **it should never be modified**! Flyway tracks each migration's execution history, and modifying an already executed script could lead to inconsistencies between environments.
+
 to modify a database schema using Flyway, developers create migration files following a strict naming convention. The format for the migration filename should be:
 V{version_number}__description.sql, where:
 

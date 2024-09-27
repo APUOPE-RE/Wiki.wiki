@@ -1,0 +1,16 @@
+## What is flyway?
+Flyway is a database migration tool that automates the process of version-controlling schema changes. It enables developers to apply and track incremental changes to the database
+
+## How to make changes to the database
+to modify a database schema using Flyway, developers create migration files following a strict naming convention. The format for the migration filename should be:
+V{version_number}__description.sql, where:
+
+V indicates a versioned migration.
+{version_number} is the migration number (e.g., 1, 2, 3).
+description is a brief explanation of what the migration does.
+
+Migration files are saved to backend/src/main/resources/db/migration folder.
+
+You can test the script by running it manually to database, "docker-compose up" should also run all the migration scripts found in the folder automatically.
+
+Once a migration script is applied, it should never be modified. Flyway tracks each migration's execution history, and modifying an already executed script could lead to inconsistencies between environments.

@@ -16,3 +16,11 @@ Migration files are saved to backend/src/main/resources/db/migration folder.
 You can test the script by running it manually to database, "docker-compose up" should also run all the migration scripts found in the folder automatically.
 
 Once a migration script is applied, it should never be modified. Flyway tracks each migration's execution history, and modifying an already executed script could lead to inconsistencies between environments.
+
+## Running JOOQ code generation
+
+If your sql-migration does structural changes (new columns or tables for example), remember to update JOOQ by running code-generation. 
+navigate to the root of backend: \APUOPE-RE\backend
+run: mvn generate-resources -P jooq-codegen
+
+This should update JOOQ-files and create new ones if needed. Remember to add newly generated files with "git add".

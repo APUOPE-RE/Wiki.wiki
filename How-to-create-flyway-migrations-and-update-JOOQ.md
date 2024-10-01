@@ -20,8 +20,8 @@ Once a migration script is applied, it should never be modified. Flyway tracks e
 ## Running JOOQ code generation
 
 If your sql-migration does structural changes (new columns or tables for example), remember to update JOOQ by running code-generation. 
-navigate to the root of backend: \APUOPE-RE\backend
-run: mvn generate-resources -P jooq-codegen
+1. navigate to the root of backend: \APUOPE-RE\backend
+2. run: mvn generate-resources -P jooq-codegen
 
 This should update JOOQ-files and create new ones if needed. Remember to add newly generated files with "git add".
 

@@ -24,3 +24,13 @@ navigate to the root of backend: \APUOPE-RE\backend
 run: mvn generate-resources -P jooq-codegen
 
 This should update JOOQ-files and create new ones if needed. Remember to add newly generated files with "git add".
+
+## Installing maven to windows
+
+To run "mvn" command you need to have maven installed.
+
+1. Go to https://maven.apache.org/download.cgi
+2. Download apache-maven-3.9.9-bin.zip
+3. Extract files to some directory (I extracted to programfiles).
+4. Add maven to PATH. (Instructions if you haven't done this before: https://www.eukhost.com/kb/how-to-add-to-the-path-on-windows-10-and-windows-11/)
+5. Verify installation by running: mvn -v

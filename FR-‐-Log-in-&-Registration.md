@@ -51,6 +51,7 @@ User's credentials are stored in database table **Users**
 | password_hash | VARCHAR(255) | - | FALSE | - |
 | created | TIMESTAMP | - | FALSE | DEFAULT CURRENT_TIMESTAMP | 
 | updated | TIMESTAMP | - | FALSE | - DEFAULT CURRENT_TIMESTAMP<br>- ON UPDATE CURRENT_TIMESTAMP |
+| verified | BOOLEAN | - | FALSE | - |
 
 # 5. Session
 When user logs in to the application, each session's log in and log out timestamps are stored in database table **Session**

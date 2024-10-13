@@ -48,7 +48,7 @@ The UI of _Reset password_ -page is defined below:
 
 <UI pic here>
 
-# 4. Database
+# 2. Database
 ## user-table
 User's credentials are stored in database table _users_.
 | Column | Type | Key | Nullable | Other |

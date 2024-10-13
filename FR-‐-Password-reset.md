@@ -28,3 +28,13 @@ The UI of _Reset password_ -page is defined below:
   - When clicking the button, new password is saved to database for the user. The correct user, which password is changed, is verified by the unique UUID string at the end of the page URL.
 
 <UI pic here>
+
+# 3. Database
+## token-table
+When a user resets their password, a token is included in the reset password link sent to user's email. Token will have an expiration time and foreign key link to _user_-table.
+| Column | Type | Key | Nullable | Other |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| id | INT | PRIMARY KEY | FALSE | - |
+| account_id | INT | FOREIGN KEY users(id) | FALSE | - |
+| uuid  | UUID | - | FALSE | UNIQUE |
+| expiration_time  | TIMESTAMP | - | FALSE | - |

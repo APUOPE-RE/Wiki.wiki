@@ -1,4 +1,4 @@
-Via _Log in_ and _Register_ pages student can start using the teaching assistant. If user has forgotten password, it can be renewed via _Return password_ -page. Under this FR, there is described what properties each of the pages have and how user can log in and register to the application and how user can renew password.
+Student can log in to the APUOPE-RE teaching assistant via the _Log in_ -page. If user has forgotten their password, it can be renewed via _Forgot your password_ -page. Under this FR, there is described what properties _Log in_ -page has and how user can log in to the application.
 
 # 1. Log in
 ## Description

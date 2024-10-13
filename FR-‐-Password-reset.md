@@ -1,3 +1,4 @@
+Through the _Forgot your password_ page user can send a request to reset their password. With a link sent to user's email, user can reset their password in a 30 minute time cap. After successful password reset, user may instantly log in to the APUOPE-RE teaching assistant tool with the new password.
 
 # 1. Forgot your password
 ## Description

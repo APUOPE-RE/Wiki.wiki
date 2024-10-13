@@ -1,3 +1,5 @@
+By registering to APUOPE-RE application, student can start using the APUOPE-RE teaching assistant tool. Registering is done via _Register_ -page and account verification is done through the link sent to the email address defined by the user. Under this page, there is specified what properties are included in the _Register_ -page and how the registration flow goes.
+
 # 1. Registration
 ## Description
 Via the registration page, user can create credentials to access the application. To sign up, user must define username and password which to use when logging in. Email is needed for registration so user can confirm the account and renew password, if password was forgotten. If there is already made an account by the given username or email, application shows *e.g.* "There is already a user with this username. Enter different username." or "An account with this email already exists." info/warning text on the UI.

@@ -19,3 +19,16 @@ The UI of _Sign up_ -page is defined below:
 
 ![sign_up](https://github.com/user-attachments/assets/d82dee13-713d-4761-a136-8b1b01b2a976)
 
+# 2. Database
+## user-table
+User's credentials are stored in database table _users_.
+| Column | Type | Key | Nullable | Other |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| id | SERIAL | PRIMARY KEY | FALSE  | - |
+| uuid | UUID | - | FALSE | UNIQUE |
+| username | VARCHAR(50) | - | FALSE | UNIQUE |
+| email | VARCHAR(100) | - | FALSE | UNIQUE |
+| password_hash | VARCHAR(255) | - | FALSE | - |
+| created | TIMESTAMP | - | FALSE | DEFAULT CURRENT_TIMESTAMP | 
+| updated | TIMESTAMP | - | FALSE | - DEFAULT CURRENT_TIMESTAMP<br>- ON UPDATE CURRENT_TIMESTAMP |
+| verified | BOOLEAN | - | FALSE | - |

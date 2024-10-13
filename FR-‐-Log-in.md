@@ -40,12 +40,3 @@ When user logs in to the application, each session's log in and log out timestam
 | account_id | INT | FOREIGN KEY users(id) | FALSE |
 | log_in  | TIMESTAMP | - | FALSE |
 | log_out  | TIMESTAMP | - | TRUE |
-
-## token-table
-When a user resets their password, a token is included in the reset password link sent to user's email. Token will have an expiration time and foreign key link to _user_-table.
-| Column | Type | Key | Nullable | Other |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| id | INT | PRIMARY KEY | FALSE | - |
-| account_id | INT | FOREIGN KEY users(id) | FALSE | - |
-| uuid  | UUID | - | FALSE | UNIQUE |
-| expiration_time  | TIMESTAMP | - | FALSE | - |

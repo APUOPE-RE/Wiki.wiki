@@ -1,4 +1,4 @@
-# Current version of product roadmap (Version 2.)
+# Current version of product roadmap (Version 3.)
 ![image](https://github.com/user-attachments/assets/15de6110-e96c-4baf-b0c5-a5eac06c1fed)
 
 ## Roadmap Version 2.

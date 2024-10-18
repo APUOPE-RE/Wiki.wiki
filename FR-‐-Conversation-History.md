@@ -4,8 +4,8 @@ On this page, there is a description of how the implemented tool should store an
 The implemented tool should store and fetch conversation history. 
 
 # 2. UI & Functionality
-- Starting a Conversation
-　- Users can start a new conversation by clicking the “+” button. If nothing is entered after clicking “+”, the record will not be created.
+- Starting a Conversation:
+  - Users can start a new conversation by clicking the “+” button. If nothing is entered after clicking “+”, the record will not be created.
 
 - Saving Timing:
   - When a user starts a new conversation session (input), the content of that session is saved as part of the conversation history.

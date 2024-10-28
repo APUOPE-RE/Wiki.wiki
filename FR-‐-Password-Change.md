@@ -1,5 +1,4 @@
 # 1. Description
-## Description
 After logging in, users can change their current password.
 
 # 2. UI & Functionality

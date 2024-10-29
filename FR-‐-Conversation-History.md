@@ -28,7 +28,7 @@ The implemented tool should store and fetch conversation history.
 
 # 3. Database
 **TBD**
-## user-table
+## conversation-table
 User's conversation sessions are stored in the database table _conversations_.
 | Column | Type | Key | Nullable | Other |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -37,6 +37,7 @@ User's conversation sessions are stored in the database table _conversations_.
 | created | TIMESTAMP | - | FALSE | DEFAULT CURRENT_TIMESTAMP |
 | updated | TIMESTAMP | - | FALSE | DEFAULT CURRENT_TIMESTAMP<br>ON UPDATE CURRENT_TIMESTAMP |
 
+## message-table
 <br>User's messages are stored in the database table _messages_.
 | Column | Type | Key | Nullable | Other |
 | ------------- | ------------- | ------------- | ------------- | ------------- |

@@ -10,11 +10,12 @@ The implemented tool should store, fetch, and display quiz results. It also anal
   - Clicking on a quiz result in the list opens the results for the specified quiz.
   - When a quiz result is opened, it is highlighted in the quiz results list.
   - The quiz results display the following items for each question:
-    - completed date and time
-    - topic
-    - user's answers
-    - correct/model
+    - question sentence
+    - topic area
+    - user's answer
+    - correct/model answer
     - user's score
+    - completed date and time
 
 - Displaying results analysis
   
@@ -22,5 +23,26 @@ TBD
 
 - Exporting results
   - Both the results page and the results analysis page have a button or similar function that allows users to export the results to a file format.
-  - The results can be downloaded on users' devices as a PDF file at least.
+  - The results can be downloaded on users' devices as a PDF file.
 
+# 3. Database
+**TBD**
+## quiz-table
+User's quiz results are stored in the database table _quizzes_.
+| Column | Type | Key | Nullable | Other |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| quiz_id | SERIAL | PRIMARY KEY | FALSE  | - |
+| question_sentence | TEXT | - | FALSE | - |
+| topic_area | VARCHAR(255) | - | FALSE  | - |
+| correct_answer | TEXT | - | FALSE | - |
+
+## quiz_result-table
+User's quiz results are stored in the database table _quiz_results_.
+| Column | Type | Key | Nullable | Other |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| result_id | SERIAL | PRIMARY KEY | FALSE  | - |
+| username | VARCHAR(50) | - | FALSE | UNIQUE<br>- References to a _users_ table |
+| quiz_id | SERIAL | - | FALSE | UNIQUE<br>- References to a _quizzes_ table |
+| user_answer | TEXT | - | FALSE | - |
+| score | INTEGER | - | FALSE | - |
+| created | TIMESTAMP | - | FALSE | DEFAULT CURRENT_TIMESTAMP |

@@ -16,6 +16,7 @@ The test template file has fields for:
 - Step Passed = Checkbox for marking if the step was passed successfully.
 - Step Failed = Checkbox for marking if the step was failed.
 - Comment on step results = Comment here if a test fails to describe the failure, or if you have a note regarding the step.
+- TEST PASSED? = A handy tool that lights up as Green "True" when all steps of a test case have been successfully passed, and as Red "False" when test cases haven't been run through, or if one of the steps has failed.
 
 ## When to do testing?
 Short answer = Whenever you have spare time.

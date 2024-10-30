@@ -60,3 +60,6 @@ Testing is an integral part of the quality assurance process in software develop
 As is mentioned in the course material - If you were the customer buying software, you would most certainly want to know if the software has been tested for bugs, and what parts of it have been tested. By doing test cases and categorizing them to certain parts of the program (for example "Access Management", and more specifically "New user registration and Login"), we know _what parts of the software have been tested_. With this information turned upside-down, we can also tell:
 - What parts haven't been tested.
 - What parts we should be testing.
+
+## System Testing documentation
+Completed System Tests should be marked at wiki page [System Testing Documentation](https://github.com/APUOPE-RE/Wiki/wiki/System-Testing-Documentation)

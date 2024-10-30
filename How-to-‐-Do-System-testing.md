@@ -10,13 +10,31 @@ The test template file has fields for:
 - Test Date
 - Title = The name of the test.
 - Test scope = What part of the program the test case tests.
+
+View of the ID, Date, Title and Scope of the test, as well as the name of the tester:
+
+![image](https://github.com/user-attachments/assets/d06333a4-d96a-427d-8f33-9474aff87e7a)
+
 - Test step = The number of the test step.
 - Step Action = Description of what is done in each step.
 - Expected result of the step = What should happen after each step.
+
+View of the test case steps and expected outcomes:
+
+![image](https://github.com/user-attachments/assets/dc81fbbf-b826-4a67-93b1-f0968ec85517)
+
 - Step Passed = Checkbox for marking if the step was passed successfully.
 - Step Failed = Checkbox for marking if the step was failed.
 - Comment on step results = Comment here if a test fails to describe the failure, or if you have a note regarding the step.
+
+Fictional scenario where a step was failed, and a comment on the failure has been added:
+
+![image](https://github.com/user-attachments/assets/291cdd2a-047f-434e-b183-acde29a7bbe6)
+
 - TEST PASSED? = A handy tool that lights up as Green "True" when all steps of a test case have been successfully passed, and as Red "False" when test cases haven't been run through, or if one of the steps has failed.
+
+![image](https://github.com/user-attachments/assets/8f30edcf-721b-4e1a-9517-6fe0cbb609ea)
+
 
 ## When to do testing?
 Short answer = Whenever you have spare time.

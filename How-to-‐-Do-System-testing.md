@@ -20,7 +20,7 @@ The test template file has fields for:
 ## When to do testing?
 Short answer = Whenever you have spare time.
 
-### Longer answer:
+**Longer answer:**
 
 Consider running test cases if:
 - New code is added to the program.

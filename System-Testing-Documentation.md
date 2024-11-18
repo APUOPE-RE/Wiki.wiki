@@ -8,6 +8,7 @@
 | 8.11.2024  | Atte Tanskanen |  UI |  UI responsiveness/Usability on mobile | Fail  | [Issue #54](https://github.com/APUOPE-RE/frontend/issues/54) and [Issue #55](https://github.com/APUOPE-RE/frontend/issues/55)  | No  |  - |   |
 | 15.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | No  |  - |   |
 | 15.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Passed  | - | - |  [System testing - Run 15.11.2024.xlsx](https://github.com/user-attachments/files/17781003/System.testing.-.Run.15.11.2024.xlsx) |
+| 18.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Passed  | - | - | [System testing - Run 18.11.2024.xlsx](https://github.com/user-attachments/files/17805034/System.testing.-.Run.18.11.2024.xlsx) |
 |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |

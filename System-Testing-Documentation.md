@@ -10,6 +10,7 @@
 | 15.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Passed  | - | - |  [System testing - Run 15.11.2024.xlsx](https://github.com/user-attachments/files/17781003/System.testing.-.Run.15.11.2024.xlsx) |
 | 18.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Passed  | - | - | [System testing - Run 18.11.2024.xlsx](https://github.com/user-attachments/files/17805034/System.testing.-.Run.18.11.2024.xlsx) |
 | 20.11.2024  | Atte Tanskanen  | UI  |  Branch #84, new navbar button design  | Pass  |  https://github.com/APUOPE-RE/frontend/pull/84 | -  |  - | -  |
+| 23.11.2024  |  Atte Tanskanen | Access Management / Chatting with LLM |  Login / Starting a new chat |  Pass / Fail | Issue for creating previous conversations: https://github.com/APUOPE-RE/frontend/issues/38  |  - |  [System testing - Run 23.11.2024.xlsx](https://github.com/user-attachments/files/17881930/System.testing.-.Run.23.11.2024.xlsx) |
 |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |

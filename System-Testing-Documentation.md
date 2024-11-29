@@ -3,14 +3,14 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1.11.1900  | Theodore Tester  | Access Management  | New user registration and Login  | Fail  | [Example link](https://en.wikipedia.org/wiki/Coffeemaker)  | Yes  | [Test cases 1.1.1990.xlsx](https://github.com/user-attachments/files/17576279/Test.cases.1.1.1990.xlsx) |
 | 1.11.2024  | Atte Tanskanen |  Access Management |  New user registration and Login | Fail  | https://github.com/APUOPE-RE/frontend/issues/41  | Yes  |  - |   |
-| 1.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | No  |  - |   |
+| 1.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | Yes  |  - |   |
 | 6.11.2024  | Atte Tanskanen  |  Access Management | Password reset  |  Fail | https://github.com/APUOPE-RE/backend/issues/34  | No  | [System testing - Run 6.11.2024.xlsx](https://github.com/user-attachments/files/17651181/System.testing.-.Run.6.11.2024.xlsx)  |   |
-| 8.11.2024  | Atte Tanskanen |  UI |  UI responsiveness/Usability on mobile | Fail  | [Issue #54](https://github.com/APUOPE-RE/frontend/issues/54) and [Issue #55](https://github.com/APUOPE-RE/frontend/issues/55)  | No  |  - |   |
+| 8.11.2024  | Atte Tanskanen |  UI |  UI responsiveness/Usability on mobile | Fail  | [Issue #54](https://github.com/APUOPE-RE/frontend/issues/54) and [Issue #55](https://github.com/APUOPE-RE/frontend/issues/55)  | Yes  |  - |   |
 | 15.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | No  |  - |   |
 | 15.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Passed  | - | - |  [System testing - Run 15.11.2024.xlsx](https://github.com/user-attachments/files/17781003/System.testing.-.Run.15.11.2024.xlsx) |
 | 18.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Passed  | - | - | [System testing - Run 18.11.2024.xlsx](https://github.com/user-attachments/files/17805034/System.testing.-.Run.18.11.2024.xlsx) |
 | 20.11.2024  | Atte Tanskanen  | UI  |  Branch #84, new navbar button design  | Pass  |  https://github.com/APUOPE-RE/frontend/pull/84 | -  |  - | -  |
-| 23.11.2024  |  Atte Tanskanen | Access Management / Chatting with LLM |  Login / Starting a new chat |  Pass / Fail | Issue for creating previous conversations: https://github.com/APUOPE-RE/frontend/issues/38  |  - |  [System testing - Run 23.11.2024.xlsx](https://github.com/user-attachments/files/17881930/System.testing.-.Run.23.11.2024.xlsx) |
+| 23.11.2024  |  Atte Tanskanen | Access Management / Chatting with LLM |  Login / Starting a new chat |  Pass / Fail | Issue for creating previous conversations: https://github.com/APUOPE-RE/frontend/issues/38  |  Yes (creation of chat list was delayed) |  [System testing - Run 23.11.2024.xlsx](https://github.com/user-attachments/files/17881930/System.testing.-.Run.23.11.2024.xlsx) |
 |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |

@@ -16,7 +16,6 @@
 ## December
 | Date  | Name of tester | Test scope  | Test title/name | Pass or Failed  | Link to bug issue (if valid) | Bug solved(yes/no) if valid| Link to test file  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1.12.1900  | Theodore Tester  | Access Management  | New user registration and Login  | Fail  | [Example link](https://en.wikipedia.org/wiki/Coffeemaker)  | Yes  | [Test cases 1.1.1990.xlsx](https://github.com/user-attachments/files/17576279/Test.cases.1.1.1990.xlsx) |
 | 1.12.2024  |  Atte Tanskanen | Access Management / Chatting with LLM | Branch #91/Register/Login/Password reset/Chatting  |  Pass |  - | -  |  [System testing - Run 1.12.2024.xlsx](https://github.com/user-attachments/files/17970124/System.testing.-.Run.1.12.2024.xlsx) |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |

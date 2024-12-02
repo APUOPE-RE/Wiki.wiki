@@ -17,7 +17,7 @@
 | Date  | Name of tester | Test scope  | Test title/name | Pass or Failed  | Link to bug issue (if valid) | Bug solved(yes/no) if valid| Link to test file  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1.12.2024  |  Atte Tanskanen | Access Management / Chatting with LLM | Branch #91/Register/Login/Password reset/Chatting  |  Pass |  - | -  |  [System testing - Run 1.12.2024.xlsx](https://github.com/user-attachments/files/17970124/System.testing.-.Run.1.12.2024.xlsx) |
-|   |   |   |   |   |   |   |   |
+|  2.12.2024 |  Atte Tanskanen |  Access Management |  Login | Fail  | https://github.com/APUOPE-RE/backend/issues/54  |  No | [Exploratory testing - Login - 2.12.2024.docx](https://github.com/user-attachments/files/17983499/Exploratory.testing.-.Login.-.2.12.2024.docx)  |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |

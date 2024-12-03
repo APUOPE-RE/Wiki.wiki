@@ -18,7 +18,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1.12.2024  |  Atte Tanskanen | Access Management / Chatting with LLM | Branch #91/Register/Login/Password reset/Chatting  |  Pass |  - | -  |  [System testing - Run 1.12.2024.xlsx](https://github.com/user-attachments/files/17970124/System.testing.-.Run.1.12.2024.xlsx) |
 |  2.12.2024 |  Atte Tanskanen |  Access Management |  Login | Fail  | https://github.com/APUOPE-RE/backend/issues/54  |  No | [Exploratory testing - Login - 2.12.2024.docx](https://github.com/user-attachments/files/17983499/Exploratory.testing.-.Login.-.2.12.2024.docx)  |
-|   |   |   |   |   |   |   |   |
+| 3.12.2024  | Atte Tanskanen  | Access Management / Chatting with LLM  | Login/Logout/Chatting with LLM  | Pass  |  - | -  |  Automated test cases |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |

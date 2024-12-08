@@ -17,9 +17,11 @@
 | Date  | Name of tester | Test scope  | Test title/name | Pass or Failed  | Link to bug issue (if valid) | Bug solved(yes/no) if valid| Link to test file  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 1.12.2024  |  Atte Tanskanen | Access Management / Chatting with LLM | Branch #91/Register/Login/Password reset/Chatting  |  Pass |  - | -  |  [System testing - Run 1.12.2024.xlsx](https://github.com/user-attachments/files/17970124/System.testing.-.Run.1.12.2024.xlsx) |
+| 1.12.2024  | Fumika Matsuda | Access management | Reset Password/ Login | Fail  | https://github.com/APUOPE-RE/backend/issues/58 | No  | -  |
 |  2.12.2024 |  Atte Tanskanen |  Access Management |  Login | Fail  | https://github.com/APUOPE-RE/backend/issues/54  |  No | [Exploratory testing - Login - 2.12.2024.docx](https://github.com/user-attachments/files/17983499/Exploratory.testing.-.Login.-.2.12.2024.docx)  |
 | 3.12.2024  | Atte Tanskanen  | Access Management / Chatting with LLM  | Login/Logout/Chatting with LLM  | Pass  |  - | -  |  Automated test cases |
 | 4.12.2024  | Atte Tanskanen | Access management / Chatting with LLM / Quiz  | Registering / Login / Chatting with LLM / Quiz generating and result exporting  | Pass  | -  | -  |  [System testing - Run 4.12.2024.xlsx](https://github.com/user-attachments/files/18013830/System.testing.-.Run.4.12.2024.xlsx) |
+| 8.12.2024  | Fumika Matsuda | Access management | Chatbot/ Quiz Maker / Previous Quizzes | Fail  | https://github.com/APUOPE-RE/backend/issues/57 | No  | -  |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |

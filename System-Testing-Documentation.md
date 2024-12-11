@@ -5,7 +5,7 @@
 | 1.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | Yes  |  - |   |
 | 6.11.2024  | Atte Tanskanen  |  Access Management | Password reset  |  Fail | https://github.com/APUOPE-RE/backend/issues/34  | No  | [System testing - Run 6.11.2024.xlsx](https://github.com/user-attachments/files/17651181/System.testing.-.Run.6.11.2024.xlsx)  |   |
 | 8.11.2024  | Atte Tanskanen |  UI |  UI responsiveness/Usability on mobile | Fail  | [Issue #54](https://github.com/APUOPE-RE/frontend/issues/54) and [Issue #55](https://github.com/APUOPE-RE/frontend/issues/55)  | Yes  |  - |   |
-| 15.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | No  |  - |   |
+| 15.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | Yes  |  - |   |
 | 15.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Pass  | - | - |  [System testing - Run 15.11.2024.xlsx](https://github.com/user-attachments/files/17781003/System.testing.-.Run.15.11.2024.xlsx) |
 | 18.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Pass  | - | - | [System testing - Run 18.11.2024.xlsx](https://github.com/user-attachments/files/17805034/System.testing.-.Run.18.11.2024.xlsx) |
 | 20.11.2024  | Atte Tanskanen  | UI  |  Branch #84, new navbar button design  | Pass  |  https://github.com/APUOPE-RE/frontend/pull/84 | -  |  - | -  |

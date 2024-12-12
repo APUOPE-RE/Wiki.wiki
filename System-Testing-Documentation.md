@@ -8,7 +8,7 @@
 | 15.11.2024  | Atte Tanskanen |  UI |  Spelling issue in Toolbar | Fail  | https://github.com/APUOPE-RE/frontend/issues/42  | Yes  |  - |   |
 | 15.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Pass  | - | - |  [System testing - Run 15.11.2024.xlsx](https://github.com/user-attachments/files/17781003/System.testing.-.Run.15.11.2024.xlsx) |
 | 18.11.2024  | Atte Tanskanen |  Access Management |  New user registration, Login and Password reset| Pass  | - | - | [System testing - Run 18.11.2024.xlsx](https://github.com/user-attachments/files/17805034/System.testing.-.Run.18.11.2024.xlsx) |
-| 20.11.2024  | Atte Tanskanen  | UI  |  Branch #84, new navbar button design  | Pass  |  https://github.com/APUOPE-RE/frontend/pull/84 | -  |  - | -  |
+| 20.11.2024  | Atte Tanskanen  | UI  |  Branch #84, new navbar button design  | Pass  |  https://github.com/APUOPE-RE/frontend/pull/84 | Yes  |  - | -  |
 | 23.11.2024  |  Atte Tanskanen | Access Management / Chatting with LLM |  Login / Starting a new chat |  Pass / Fail | Issue for creating previous conversations: https://github.com/APUOPE-RE/frontend/issues/38  |  Yes (creation of chat list was delayed) |  [System testing - Run 23.11.2024.xlsx](https://github.com/user-attachments/files/17881930/System.testing.-.Run.23.11.2024.xlsx) |
 | 30.11.2024  |  Atte Tanskanen | Access Management / Chatting with LLM | Register/Login/Password reset/Chatting  |  Pass |  - | -  |  [System testing - Run 30.11.2024.xlsx](https://github.com/user-attachments/files/17966260/System.testing.-.Run.30.11.2024.xlsx) |
 

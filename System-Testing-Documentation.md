@@ -208,4 +208,7 @@ Installation instructions for Seleniumlibrary: https://robotframework.org/Seleni
 2. Navigate and run the chosen test case in the command prompt or in the terminal of your choice:
 ![image](https://github.com/user-attachments/assets/26c090fa-f7ec-451b-a47b-c35cd62dd016)
 
+3. After running a test, a test report is generated, with information on run test steps, and whether or not the test has concluded successfully:
+![image](https://github.com/user-attachments/assets/9bc34c29-fc6a-4aea-bbac-8b402ab87fed)
+
 

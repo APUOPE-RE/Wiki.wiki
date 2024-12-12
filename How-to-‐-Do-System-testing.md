@@ -1,9 +1,9 @@
 ## Overview
-Attached is the Excel template for system testing (30.10.2024 Note - Excel file contains test cases regarding Login/registration and password reset functionalities. Excel file for test template will be updated when changes are made).
+Attached is the Excel template for system testing (12.12.2024 Note - Excel file contains test cases regarding Login/registration and password reset functionalities. Excel file for test template will be updated when changes are made).
 
-Download link for the Excel test template: (Updated 30.10.2024)
+Download link for the Excel test template: (Updated 12.12.2024)
 
-[System testing - Test cases 30.10.2024.xlsx](https://github.com/user-attachments/files/17576054/System.testing.-.Test.cases.30.10.2024.xlsx)
+[System testing - Test cases 12.12.2024.xlsx](https://github.com/user-attachments/files/18114404/System.testing.-.Test.cases.30.11.2024.xlsx)
 
 
 The view in the Excel file:

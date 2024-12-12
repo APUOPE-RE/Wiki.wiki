@@ -209,6 +209,7 @@ Installation instructions for Seleniumlibrary: https://robotframework.org/Seleni
 ![image](https://github.com/user-attachments/assets/26c090fa-f7ec-451b-a47b-c35cd62dd016)
 
 3. After running a test, a test report is generated, with information on run test steps, and whether or not the test has concluded successfully:
-![image](https://github.com/user-attachments/assets/9bc34c29-fc6a-4aea-bbac-8b402ab87fed)
+![image](https://github.com/user-attachments/assets/6c99b3f0-3e1f-4307-bc55-2547fea3b6d3)
+
 
 

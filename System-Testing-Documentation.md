@@ -27,3 +27,185 @@
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |
+
+## Automation of the System Testing process
+3 automated test files were made in python, utilizing Robot Framework and its Seleniumlibrary:
+
+### chatTest.robot
+chatTest.robot is a script that tests logging in to the application with correct credentials, choosing a topic and prompting the chatbot with text. If the test runs as intended, the app let's the user login, directs them to the chatbot page, where the user chooses a topic and prompts the LLM, gets a response, and then logs the user out, taking them back to the login page.
+
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Variables ***
+${Login-Url}    http://localhost:3000/login     # URL to the login page of the tool
+${Browser}      Chrome                       # Name of the browser the tests are run on
+${Chatbot-Url}  http://localhost:3000/chatbot   # URL to the Chatbot page of the tool
+${prompt}   Tell me about requirements engineering in software development      # Prompt to insert into the Chatbot
+
+*** Test Cases ***
+LoginTest
+    Open Browser To Login Page
+    Type In Username    testUser@gmail.com   # User email
+    Type In Password    password    # User password
+    Submit Credentials
+    Chatbot Page Should Be Open
+    Press New Conversation
+    Type In Prompt
+    Submit Prompt
+    Press Logout
+    Login Page Should Be Open
+    [Teardown]    Close Browser
+
+*** Keywords ***
+Open Browser To Login Page
+    Open Browser    ${Login-Url}     ${Browser}
+    wait for condition    return document.readyState == "complete"
+
+Type In Username
+    [Arguments]    ${username}
+    input text    id=email  ${username}
+
+Type In Password
+    [Arguments]    ${password}
+    input text    id=passwordHash  ${password}
+
+Submit Credentials
+    click button    id=submit-login
+
+Chatbot Page Should Be Open
+    wait until location does not contain    ${Login-Url}
+    wait for condition    return document.readyState == "complete"
+
+Press New Conversation
+    click image    id=new_conversation
+    click element    id=Lecture 2
+    click button    id=create_chat
+
+Type In Prompt
+    input text    id=input  ${prompt}
+
+Submit Prompt
+    click button     id=submit_prompt
+    wait until page contains element    bot_response
+
+Press Logout
+    click image    id=user-icon
+    click button    id=logout-button
+
+Login Page Should Be Open
+    wait until location does not contain    ${Chatbot-Url}
+    wait for condition    return document.readyState == "complete"
+```
+
+### loginTest.robot
+loginTest.robot is a script that tests logging in to and out of the application with correct credentials. If the test runs as intended, the app let's the user login, directs them to the chatbot page, and then logs them out, taking them back to the login page.
+
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Variables ***
+${Login-Url}    http://localhost:3000/login     # URL to the login page of the tool
+${Browser}      Chrome                        # Name of the browser the tests are run on
+${Chatbot-Url}  http://localhost:3000/chatbot   # URL to the Chatbot page of the tool
+
+*** Test Cases ***
+LoginTest
+    Open Browser To Login Page
+    Type In Username    testUser@gmail.com   # User email
+    Type In Password    password    # User password
+    Submit Credentials
+    Chatbot Page Should Be Open
+    Press Logout
+    Login Page Should Be Open
+    [Teardown]    Close Browser
+
+*** Keywords ***
+Open Browser To Login Page
+    Open Browser    ${Login-Url}     ${Browser}
+    wait for condition    return document.readyState == "complete"
+
+Type In Username
+    [Arguments]    ${username}
+    input text    id=email  ${username}
+
+Type In Password
+    [Arguments]    ${password}
+    input text    id=passwordHash  ${password}
+
+Submit Credentials
+    click button    id=submit-login
+
+Chatbot Page Should Be Open
+    wait until location does not contain    ${Login-Url}
+    wait for condition    return document.readyState == "complete"
+
+Press Logout
+    click image    id=user-icon
+    click button    id=logout-button
+
+Login Page Should Be Open
+    wait until location does not contain    ${Chatbot-Url}
+    wait for condition    return document.readyState == "complete"
+```
+
+### badLoginTest.robot
+badLoginTest.robot is a script that tests logging in to the application with bad credentials. If the test runs as intended, the app blocks the login.
+
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+*** Variables ***
+${Login-Url}    http://localhost:3000/login     # URL to the login page of the tool
+${Browser}      Chrome                        # Name of the browser the tests are run on
+${Chatbot-Url}  http://localhost:3000/chatbot   # URL to the Chatbot page of the tool
+
+*** Test Cases ***
+LoginTest
+    Open Browser To Login Page
+    Submit Credentials
+    Type In Username    wrong@gmail.com     # Incorrect user email
+    Type In Password    fake        # Incorrect password
+    Submit Credentials
+    Login Page Should Be Open
+    [Teardown]    Close Browser
+
+*** Keywords ***
+Open Browser To Login Page
+    Open Browser    ${Login-Url}     ${Browser}
+    wait for condition    return document.readyState == "complete"
+
+Type In Username
+    [Arguments]    ${username}
+    input text    id=email  ${username}
+
+Type In Password
+    [Arguments]    ${password}
+    input text    id=passwordHash  ${password}
+
+Submit Credentials
+    click button    id=submit-login
+
+Login Page Should Be Open
+    wait until location does not contain    ${Chatbot-Url}
+    wait for condition    return document.readyState == "complete"
+```
+
+
+### How to run the automated test cases:
+1. Make sure the following are installed to your computer:
+- Python
+- Robot framework
+- Seleniumlibrary for Robot framework
+
+Installation instruction for Python and Robot framework: https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html
+
+Installation instructions for Seleniumlibrary: https://robotframework.org/SeleniumLibrary/
+
+2. Navigate and run the chosen test case in the command prompt or in the terminal of your choice:
+![image](https://github.com/user-attachments/assets/26c090fa-f7ec-451b-a47b-c35cd62dd016)
+
+
